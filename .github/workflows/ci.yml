@@ -23,7 +23,7 @@ jobs:
         run: mvn -B test
   image:
     needs: test
-    if: github_event_name == 'push'
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
     permissions:
       contents: read
